@@ -14,3 +14,19 @@
 2026-05-30 07:28:52,349 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 192.168.1.8. | Details: Failed access to sensitive resource: /admin
 2026-05-30 07:28:52,349 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 192.168.1.18. | Details: Failed access to sensitive resource: /admin
 2026-05-30 07:28:52,350 - INFO - [RESPONSE][LOW] INCREASING MONITORING: Anomaly detected for IP: 10.0.0.50. | Details: IP volume 25 is significantly above average (Z-score: 3.79)
+2026-05-30 07:58:00,504 - CRITICAL - [RESPONSE][CRITICAL] BLOCKING IP: 10.0.0.50 for 24 hours. | Details: 25 failed login attempts detected.
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 192.168.1.13. | Details: Failed access to sensitive resource: /admin
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 192.168.1.17. | Details: Failed access to sensitive resource: /admin
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_0
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_1
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_2
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_3
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_4
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_5
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_6
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_7
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_8
+2026-05-30 07:58:00,505 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 172.16.0.5. | Details: Failed access to sensitive resource: /hidden_path_9
+2026-05-30 07:58:00,506 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 192.168.1.8. | Details: Failed access to sensitive resource: /admin
+2026-05-30 07:58:00,506 - WARNING - [RESPONSE][WARNING] ALERTING ADMIN: Potential scanning from IP: 192.168.1.18. | Details: Failed access to sensitive resource: /admin
+2026-05-30 07:58:00,506 - INFO - [RESPONSE][LOW] INCREASING MONITORING: Anomaly detected for IP: 10.0.0.50. | Details: IP volume 25 is significantly above average (Z-score: 3.79)

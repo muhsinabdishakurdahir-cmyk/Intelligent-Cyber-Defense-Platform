@@ -3,6 +3,7 @@ from threat_detection.detector import ThreatDetector
 from threat_detection.anomaly_detector import AnomalyDetector
 from response_engine.responder import ResponseEngine
 from utils.config import config
+from utils.reporter import HTMLReporter
 import os
 
 def main():
@@ -41,6 +42,11 @@ def main():
     print("\n[3] Executing automated response actions...")
     responder = ResponseEngine()
     responder.execute(all_threats)
+
+    # 4. Reporting
+    print("\n[4] Generating visual dashboard...")
+    reporter = HTMLReporter()
+    reporter.generate(logs, all_threats, responder.actions_taken)
 
     print("\n====================================================")
     print("           Security Analysis Complete")

@@ -36,13 +36,20 @@ python3 data/log_generator.py
 ```
 
 ### 3. Run the Platform
-Execute the main script to process logs and trigger responses:
+Execute the main script to process logs, trigger responses, and generate a dashboard:
 ```bash
 export PYTHONPATH=$PYTHONPATH:$(pwd)/src
 python3 src/main.py
 ```
 
-### 4. Running Tests
+### 4. View the Dashboard
+Start the local server to view the visual security dashboard:
+```bash
+python3 src/dashboard_server.py
+```
+Then open [http://localhost:8000](http://localhost:8000) in your browser.
+
+### 5. Running Tests
 Verify the detection logic with unit tests:
 ```bash
 python3 -m unittest discover tests
